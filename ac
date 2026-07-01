@@ -1,0 +1,33 @@
+print("Area Calculator")
+
+print("1. Square")
+print("2. Rectangle")
+print("3. Triangle")
+print("4. Circle")
+
+choice = int(input("Which shape would you like to calculate? "))
+
+if choice == 1:
+    side = float(input("Side: "))
+    area = side ** 2
+    print("The area is:", area)
+
+elif choice == 2:
+    length = float(input("Length: "))
+    width = float(input("Width: "))
+    area = length * width
+    print("The area is:", area)
+
+elif choice == 3:
+    base = float(input("Base: "))
+    height = float(input("Height: "))
+    area = (base * height) / 2
+    print("The area is:", area)
+
+elif choice == 4:
+    radius = float(input("Radius: "))
+    area = 3.14 * radius ** 2
+    print("The area is:", area)
+
+else:
+    print("Error: Please choose a number between 1 and 4.")
